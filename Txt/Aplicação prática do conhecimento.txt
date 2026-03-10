@@ -1,0 +1,45 @@
+Aplicação prática do conhecimento
+A limpeza e tratamento de dados é uma habilidade fundamental para qualquer analista de dados. A manipulação de grandes volumes de informações exige a capacidade de identificar e corrigir inconsistências nos dados, como valores nulos, duplicados e dados fora do padrão. Garantir que os dados estejam prontos para análise é um passo essencial para obter resultados precisos e confiáveis.
+
+Análise exploratória de dados (EDA) é uma etapa crucial no entendimento profundo dos dados. A capacidade de aplicar estatísticas descritivas e gerar visualizações permite que você identifique padrões, tendências e relações entre as variáveis. Isso ajuda a formar hipóteses e gerar insights que podem influenciar decisões estratégicas dentro da empresa.
+
+Ao participar deste desafio, você aplicará conhecimentos essenciais para a análise de grandes volumes de dados em um contexto real, onde suas descobertas poderão impactar diretamente as estratégias da empresa para melhorar o principal problema que estão tendo.
+
+Com os dados tratados e limpos, seus colegas mais experientes serão capazes de realizar uma análise mais profunda, e assim, criar modelos preditivos para que essa taxa de evasão diminua. Assim como nos desafios anteriores, neste também você terá um trello (quadro de tarefas) que vai te ajudar no passo a passo para estar realizando esse desafio.
+
+A parte mais importante desse desafio é a extração dos dados. Os dados da empresa estão em uma API que está armazenada dentro de um repositório no GitHub. O primeiro passo que você tem que fazer nesse desafio é descobrir a melhor maneira de fazer essa extração. Com a extração feita, você colocará em prática a parte T, ou seja, a parte de transformação. Você tem que transformar esses dados para em seguida poder analisar e gerar alguns insights dele.
+
+Como parte final, você deverá gerar um relatório explicando detalhadamente todo o processo de ETL feito. Ou seja, você tem que começar com uma introdução, falando o objetivo da sua análise, explicando o problema da evasão de clientes, descrever o processo de importar, limpar e tratar os dados, explicar a análise exploratória, incluindo gráficos e visualização para identificar padrões e, através disso tudo, criar uma conclusão. Ou seja, resuma os principais achados e como esses dados podem ajudar a reduzir a evasão.
+
+Também recomendamos que você ofereça sugestões baseadas nas análises para, assim, ajudar ainda mais a equipe de data science. Com esse desafio, você colocará em prática todo o seu conhecimento em ETL, análise exploratória, também conhecido na área de data science como EDA. Tudo isso utilizando Python e as suas bibliotecas nativas como Pandas, Seaborn, Matplotlib, entre outras.
+
+Com os dados devidamente tratados e analisados, é possível identificar padrões dos clientes e, assim, evitar o churn (evasão) de clientes.
+
+Telecom X - Análise de Evasão de Clientes
+Você foi contratado como assistente de análise de dados na Telecom X e fará parte do projeto "Churn de Clientes". A empresa enfrenta um alto índice de cancelamentos e precisa entender os fatores que levam à perda de clientes.
+
+Seu desafio será coletar, tratar e analisar os dados, utilizando Python e suas principais bibliotecas para extrair insights valiosos. A partir da sua análise, os demais colegas da  equipe de Data Science poderá avançar para modelos preditivos e desenvolver estratégias para reduzir a evasão.
+
+O que você vai praticar:
+✅ Importar e manipular dados de uma API de forma eficiente.
+✅ Aplicar os conceitos de ETL (Extração, Transformação e Carga) na preparação dos dados.
+✅ Criar visualizações de dados estratégicas para identificar padrões e tendências.
+✅ Realizar uma Análise Exploratória de Dados (EDA) e gerar um relatório com insights relevantes.
+
+Agora é sua vez! 🚀 Use seus conhecimentos para transformar dados brutos em informações estratégicas e ajudar a Telecom X a reter mais clientes.
+
+Caderno
+
+📌 Extracão
+
+
+     
+🔧 Transformação
+
+
+     
+📊 Carga e análise
+
+
+     
+📄Relatorio Final
